@@ -310,7 +310,19 @@ Fig 9.3: Shows that a new HTTPS (Port 443) Listener was created and that HTTPS t
 Fig 9.4: shows that website is running on https://diademempire.online/
 
 
+## Lessons Learned
 
+Working on this project gave me practical experience in designing and deploying AWS infrastructure. Some of my major takeaways include:
+
+- Understanding how public and private subnets work together within a VPC.
+- Learning how a Jump Server provides controlled access to private servers.
+- Understanding how a NAT Gateway enables private instances to access the internet.
+- Learning how Amazon EFS provides shared storage across multiple servers.
+- Understanding how an Application Load Balancer distributes incoming traffic.
+- Gaining experience with infrastructure monitoring using Datadog and Slack notifications.
+- Learning how to configure domain names and secure web applications using HTTPS.
+
+One of my biggest takeaways was understanding how different AWS services work together to build a secure and highly available infrastructure.
 
 
 
