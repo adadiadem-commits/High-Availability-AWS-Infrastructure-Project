@@ -103,27 +103,27 @@ The network configuration included:
 This setup established the secure network foundation required for the remaining components of the high-availability AWS infrastructure.
 
 <img width="1600" height="726" alt="image" src="https://github.com/user-attachments/assets/9033bcdd-f928-46fe-a5a7-deb7b6d54480" />
-Fig 1.1: Showing the created VPC
+Fig 1.1: created a VPC
 
 
 <img width="1600" height="822" alt="image" src="https://github.com/user-attachments/assets/9fc52821-0d0b-4993-a34c-8c896faf4b16" />
-Fig 1.2: Showing the four subnets that was created
+Fig 1.2: Four subnets configured within the VPC.
 
 <img width="1600" height="684" alt="image" src="https://github.com/user-attachments/assets/96db8e64-e0fc-4bbf-abfe-05cb831bccda" />
-Fig 1.3: Showing that internet gateway was created and attached to a VPC
+Fig 1.3: Internet gateway was attached to the VPC
 
 <img width="1600" height="696" alt="image" src="https://github.com/user-attachments/assets/00bd75f4-1221-41b6-a79c-644b2c3f91cf" />
-Fig 1.4: Shows that NAT gateway was created in one of the public subnets
+Fig 1.4: NAT gateway deployed in the public subnets
 
 <img width="1600" height="702" alt="image" src="https://github.com/user-attachments/assets/0d2d8c82-e782-4468-91de-8504e7d8b020" />
-Fig 1.5: Showing that a route table was created and the private subnets was attached to it while the two public subnet was attached to the main route table.
+Fig 1.5: Route table configured for private subnets and public subnet.
 
 
 <img width="1600" height="692" alt="image" src="https://github.com/user-attachments/assets/2709ec87-fac3-413c-9276-cec862c60744" />
-Fig 1.6: Shows that 3 security groups was created, which are public, private and load balancer security
+Fig 1.6: Security group created for public servers, private servers and the load balancer.
 
 <img width="1600" height="690" alt="image" src="https://github.com/user-attachments/assets/cd282a92-7e33-4ec4-9b4e-72d7981c75c7" />
-Fig 1.7: Shows the resource map
+Fig 1.7: AWS VPC resource map showing the network architecture
 
 
 # Step 2: Create Amazon EFS (Elastic File System)
@@ -307,7 +307,7 @@ Fig 9.2: Shows that the domain ownership was validated by creating the required 
 Fig 9.3: Shows that a new HTTPS (Port 443) Listener was created and that HTTPS traffic was routed to the Target Group.
 
 <img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/d2f1dead-95a5-4e9a-9dfc-366e66b272f1" />
-Fig 9.3: shows that website is running on https://diademempire.online/
+Fig 9.4: shows that website is running on https://diademempire.online/
 
 
 
