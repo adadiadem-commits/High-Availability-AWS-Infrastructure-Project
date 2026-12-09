@@ -1,3 +1,25 @@
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Project Objectives](#project-objectives)
+- [AWS Services Used](#aws-services-used)
+- [High-Level Architecture](#high-level-architecture)
+- [Project Implementation](#project-implementation)
+  - [Network Configuration](#step-1-create-the-high-availability-network)
+  - [Amazon EFS](#step-2-create-amazon-efs-elastic-file-system)
+  - [Datadog Setup](#step-3-create-a-datadog-account)
+  - [Jump Server](#step-4-create-the-jump-server-bastion-host)
+  - [Slack Notifications](#step-5-configure-slack-notifications)
+  - [Monitoring and Alerting](#step-6-configure-datadog-monitoring--alerting)
+  - [Web Application Deployment](#step-7-deploy-the-web-application)
+  - [Route 53 Configuration](#step-8-configure-route-53-hosted-zone)
+  - [HTTPS Configuration](#step-9-configure-https-ssl-certificate)
+- [Project Outcome](#project-outcome)
+
+
+
+
 # High-Availability-AWS-Infrastructure-Project
 A hands-on AWS project demonstrating the deployment of a highly available cloud infrastructure using a Jump Server, private and public subnets, NAT Gateway, Amazon EFS, Application Load Balancer, Datadog monitoring, and Slack alert integration.
 AWS High Availability Infrastructure
