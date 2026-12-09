@@ -53,6 +53,9 @@ The infrastructure consists of:
 * Datadog monitoring
 * Slack notification integration
 
+* <img width="1622" height="2434" alt="AdobeExpressPhotos_0c8e4654b6e2480e84c8c031104e1e09_CopyEdited" src="https://github.com/user-attachments/assets/78f9fe7a-09cf-4a19-9439-ea17b2652e26" />
+
+
 The Jump Server provides controlled administrative access to the private web servers, while the Application Load Balancer distributes incoming web traffic to the private servers.
 
 Project Outcome
